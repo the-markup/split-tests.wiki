@@ -8,7 +8,9 @@ When making a new release:
 2. `npm run grunt`
 3. `npm install`
 4. `docker compose exec web composer --working-dir=wp-content/plugins/split-tests update`
-5. Commit updates
-6. Tag release: `git tag [release]`
-7. Push tag: `git push [release]`
-8. [Draft a new release](https://github.com/the-markup/split-tests/releases/new)
+5. Export ACF fields
+6. Export database
+7. Commit updates
+8. Tag release: `git tag [release]`
+9. Push tag: `git push [release]`
+10. [Draft a new release](https://github.com/the-markup/split-tests/releases/new)
