@@ -9,9 +9,7 @@ When making a new release:
 3. `npm install`
 4. `docker compose exec web composer --working-dir=wp-content/plugins/split-tests update`
 5. Export ACF fields
-6. Export database
-   * Remove ACF license
-   * Delete `wp_split_tests` rows
+6. `./bin/export-db`
 7. Commit updates
 8. Tag release: `git tag [release]`
 9. Push tag: `git push [release]`
