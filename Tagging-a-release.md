@@ -2,7 +2,7 @@ When making a new release:
 
 1. Update versions in:  
    * `split-tests.php`
-   * `readme.txt`
+   * `readme.txt` - add a changelog entry to the bottom while you're in there
    * `package.json`
    * `composer.json`
 2. `npm run grunt`
